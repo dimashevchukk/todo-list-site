@@ -1,0 +1,29 @@
+body {
+    padding: 2rem 1rem;
+}
+
+.sidebar-nav {
+    text-align: center;
+}
+
+h1 {
+    margin: 1rem 3rem;
+}
+
+.add-button {
+    margin-left: 40rem
+}
+
+.tags-table {
+    width: 90%;
+    margin: 1rem 4rem;
+    border-collapse: separate;
+}
+
+.delete-confirmation {
+    margin: 10rem 20rem;
+}
+
+.delete-confirmation button {
+    margin: 1rem 11rem;
+}
